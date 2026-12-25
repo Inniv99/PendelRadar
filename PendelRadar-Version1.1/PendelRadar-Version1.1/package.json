@@ -1,0 +1,7 @@
+{
+  "name": "pendelradar", "version": "1.1.0", "private": true, "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {"dev": "wrangler dev", "deploy": "wrangler deploy", "test": "node --test tests/*.test.js", "keys": "node scripts/keys.mjs", "db:local":"wrangler d1 execute pendelradar --local --file=schema.sql","db:remote":"wrangler d1 execute pendelradar --remote --file=schema.sql"},
+  "dependencies": {"@block65/webcrypto-web-push": "2.0.0"},
+  "devDependencies": {"wrangler": "^4.0.0"}
+}
